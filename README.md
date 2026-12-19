@@ -147,10 +147,10 @@ This project is developed for academic and research purposes. It is an explorato
 
 It is not officially affiliated with or endorsed by bKash.
 
-## Author
+## About Me
 
-**[Author's Full Name]**
+**Yeasin Arafath** — MSc Computer Technology (Master of Electronic &amp; Information Engineering), Harbin Institute of Technology Shenzhen Graduate School (Shenzhen/China)
 
-- GitHub: [GitHub Profile](https://github.com/)
-- Email: [Your Email]
+[LinkedIn](https://www.linkedin.com/in/yeasin-arafath-shahin/) · yeasinarfatshahinbu@gmail.com
+
 
